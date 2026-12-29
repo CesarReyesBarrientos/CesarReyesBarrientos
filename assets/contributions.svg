@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="182" viewBox="0 0 740 182" role="img" aria-labelledby="title">
+<title id="title">GitHub contribution activity / Actividad de GitHub</title>
+
+<style>
+  .bg{fill:#f8fafc;stroke:#d0d7de}
+  .ink{fill:#24292f}.muted{fill:#57606a}
+  .l0{fill:#dfe5ec}.l1{fill:#bfdbf4}.l2{fill:#80b7e0}.l3{fill:#4587bd}.l4{fill:#1e5b91}
+  .beam{stroke:#4c92bc;fill:none}.spark{fill:#fff;stroke:#367aa9}
+  @media(prefers-color-scheme:dark){
+    .bg{fill:#101722;stroke:#344555}
+    .ink{fill:#e6edf3}.muted{fill:#9aafc5}
+    .l0{fill:#263343}.l1{fill:#305877}.l2{fill:#437da8}.l3{fill:#70b1df}.l4{fill:#c4ebff}
+    .beam{stroke:#b8eaff}.spark{fill:#fff;stroke:#b8eaff}
+  }
+  text{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+</style>
+
+<rect class="bg" x=".5" y=".5" width="739" height="181" rx="13"/>
+<text class="ink" x="20" y="27" font-size="13" font-weight="650">CONTRIBUTION ACTIVITY / ACTIVIDAD</text>
+<text class="muted" x="20" y="56" font-size="12">Waiting for the first GitHub Actions run.</text>
+<text class="muted" x="20" y="74" font-size="12">Esperando la primera ejecución de GitHub Actions.</text>
+<rect x="20" y="106" width="700" height="7" rx="3" class="l0"/>
+<rect x="20" y="106" width="60" height="7" rx="3" class="l2"><animate attributeName="x" values="20;660;20" dur="3s" repeatCount="indefinite"/></rect>
+</svg>
