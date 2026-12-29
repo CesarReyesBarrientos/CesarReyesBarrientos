@@ -1,11 +1,7 @@
 <div align="center">
   <h1>César Reyes Barrientos</h1>
   <p><strong>Software Developer · Computer Systems Engineer</strong></p>
-  <img src="./assets/ultra-instinct.svg" alt="Goku Ultra Instinct floating in a silver aura — Build. Learn. Evolve." width="740" />
-  <p>
-    <a href="https://www.linkedin.com/in/cesar-reyes-barrientos/">LinkedIn</a> ·
-    <a href="https://github.com/CesarReyesBarrientos?tab=repositories">Repositories / Repositorios</a>
-  </p>
+  <p>Build. Learn. Evolve. · Construir. Aprender. Evolucionar.</p>
   <sub>Aguascalientes, México · MX</sub>
 </div>
 
@@ -43,8 +39,15 @@ Automaticé la sincronización de datos entre SharePoint y Google Sheets para fa
 
 <sub>Updated daily via GitHub Actions · Actualización diaria mediante GitHub Actions.</sub>
 
----
+## Contact / Contacto
 
-<div align="center">
-  <sub>Always learning, always building. · Siempre aprendiendo, siempre construyendo.</sub>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292f?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cesar-reyes-barrientos/)
+[![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/CesarReyesBarrientos?tab=repositories)
+
+<p align="center">
+  <a href="https://discord.directory/emojis/goku-ui">
+    <img src="./assets/goku-ui.gif" width="108" alt="Goku Ultra Instinct animated GIF" />
+  </a>
+</p>
+
+<!-- Goku UI GIF source: https://discord.directory/emojis/goku-ui -->
